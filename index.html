@@ -281,6 +281,21 @@
   .r-arr{width:13px;height:13px;flex:none;color:var(--ink-4);transition:transform .25s var(--ease),color .25s}
   .row:hover .r-arr{transform:translate(2px,-2px);color:#ffd9b6}
 
+  /* ---------- pre-save (upcoming release) ---------- */
+  .pre{gap:12px;margin-top:8px;padding:11px 13px 11px 11px;border-color:rgba(240,161,99,.30);
+    background-color:rgba(240,161,99,.07);
+    box-shadow:0 18px 40px -30px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,226,196,.16),0 0 36px -24px rgba(240,161,99,.7)}
+  .pre:hover{background-color:rgba(240,161,99,.11);border-color:rgba(255,208,166,.46);
+    box-shadow:0 22px 46px -32px #000,inset 0 1px 0 rgba(255,236,214,.22),0 0 44px -24px rgba(240,161,99,.7)}
+  .pre .r-ico{border-color:rgba(255,208,166,.34);color:#ffd9b6;
+    background:linear-gradient(155deg,rgba(255,214,176,.20),rgba(255,161,99,.10) 55%,rgba(240,161,99,.16))}
+  .pre .r-name{color:#fff4e6}
+  .pre .r-handle{color:#b9aa96}
+  .pre::after{content:"Pre-Save";flex:none;padding:7px 11px;border-radius:999px;
+    font-size:10px;font-weight:600;letter-spacing:.02em;color:#2b1206;
+    background:linear-gradient(156deg,#ffd9b2,#f5a86c 46%,#e0643a);
+    box-shadow:0 10px 22px -12px rgba(232,110,64,.95),inset 0 1px 0 rgba(255,255,255,.55)}
+
   /* ---------- footer ---------- */
   .foot{margin-top:34px;padding-top:18px;
     border-top:1px solid rgba(255,232,206,.08);
@@ -303,7 +318,7 @@
     .js .reveal{opacity:1;transform:none}
     .aurora{animation:none}
   }
-  @media (hover:none){.s-btn:hover,.row:hover,.chip:hover,.track:hover{transform:none}}
+  @media (hover:none){.s-btn:hover,.row:hover,.chip:hover,.track:hover,.pre:hover{transform:none}}
   @media (max-width:600px){
     .hero::before{background:
       radial-gradient(54% 48% at 46% 46%,rgba(6,8,11,.42),rgba(6,8,11,.14) 64%,transparent 80%),
@@ -395,6 +410,12 @@
         <a class="chip" href="https://music.bugs.co.kr/album/4157785" target="_blank" rel="noopener">Bugs</a>
       </div>
     </div>
+
+    <a class="row pre" href="https://orcd.co/fiild-apocalypse" target="_blank" rel="noopener"
+       aria-label="Pre-save Apocalypse — single out 2027.01.08">
+      <span class="r-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 3.8h11.2a1 1 0 0 1 1 1v15.6l-6.6-4.6-6.6 4.6V4.8a1 1 0 0 1 1-1Z"/></svg></span>
+      <span class="r-txt"><span class="r-name">Apocalypse</span><span class="r-handle">Single · 2027.01.08</span></span>
+    </a>
   </section>
 
   <section class="reveal" aria-labelledby="disc-h">
